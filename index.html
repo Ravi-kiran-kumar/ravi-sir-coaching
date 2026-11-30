@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi_sir_dsc | AP DSC, TET & CTET ఉచిత ప్రిపరేషన్ & Dynamic AI App</title>
+  <meta name="description" content="Ravi_sir_dsc - AP DSC (SGT, School Assistant, TGT), AP TET, CTET అభ్యర్థుల కోసం Class-wise & Topic-wise స్టడీ మెటీరియల్, YouTube పాఠాలు, Active Recall క్విజ్, మరియు In-App Gemini AI Assistant." />
+  <meta name="keywords" content="Ravi_sir_dsc, AP DSC, AP TET, CTET, SGT, School Assistant, TGT, Telugu DSC Quiz, Ravi Kiran Sir" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Ravi_sir_dsc - AP DSC, TET & CTET ఉచిత ప్రిపరేషన్ యాప్" />
+  <meta property="og:description" content="అర్హత ఆధారంగా కోర్సులు, Class-wise & Topic-wise పాఠాలు, టైమర్ + Active Recall క్విజ్ మరియు In-App Gemini AI Builder." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #2563eb;
+      --accent: #059669;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --danger: #dc2626;
+      --pink: #be185d;
+      --ai: #6d28d9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Noto Sans Telugu, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 14px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.3px; }
+    .brand small { display: block; font-size: 12px; font-weight: 400; opacity: 0.9; }
+    .top-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    button, select, input, textarea {
+      font-family: inherit;
+      font-size: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+    }
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      background: #fff;
+      color: var(--text);
+      transition: 0.15s;
+    }
+    button:hover { opacity: 0.92; }
+    .btn-primary { background: var(--primary-light); color: #fff; border: none; }
+    .btn-accent { background: var(--accent); color: #fff; border: none; }
+    .btn-danger { background: var(--danger); color: #fff; border: none; }
+    .btn-ai { background: linear-gradient(135deg, #6d28d9, #4f46e5); color: #fff; border: none; }
+    .btn-ghost { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.35); }
+    .container { max-width: 1120px; margin: 16px auto; padding: 0 14px 40px; }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+    }
+    .card h2, .card h3 { margin-top: 0; color: var(--primary); }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-weight: 700; margin-bottom: 5px; font-size: 14px; }
+    .form-group input[type="text"],
+    .form-group input[type="tel"],
+    .form-group input[type="url"],
+    .form-group input[type="password"],
+    .form-group select,
+    .form-group textarea { width: 100%; }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #dbeafe;
+      color: #1e40af;
+      margin: 2px;
+    }
+    .pill.green { background: #dcfce7; color: #166534; }
+    .pill.pink { background: #fce7f3; color: #9d174d; }
+    .pill.purple { background: #ede9fe; color: #5b21b6; }
+    .voice-bar {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .voice-msg { font-size: 14px; color: #1e3a8a; font-weight: 600; flex: 1; min-width: 220px; }
+    .course-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .course-card.methods-card {
+      background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+      border-color: #86efac;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn { background: #e2e8f0; border: none; color: #334155; }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+    .opt-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+    }
+    .opt-btn.correct { background: #dcfce7; border-color: #16a34a; }
+    .opt-btn.wrong { background: #fee2e2; border-color: #dc2626; }
+    .gf-box {
+      background: #fdf2f8;
+      border: 1px solid #f9a8d4;
+      color: #9d174d;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-top: 8px;
+      font-weight: 700;
+    }
+    .hidden { display: none !important; }
+    .stat-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+    .stat-chip {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 8px;
+      background: #f8fafc;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+    }
+    .checkbox-grid label { font-weight: 500; display: flex; align-items: center; gap: 6px; margin: 0; }
+    .ai-studio {
+      background: linear-gradient(135deg, #f5f3ff, #eef2ff);
+      border: 2px solid #c4b5fd;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .ai-log {
+      background: #ffffff;
+      border: 1px solid #ddd6fe;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      max-height: 240px;
+      overflow-y: auto;
+      font-size: 13px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      Ravi_sir_dsc
+      <small>AP DSC • AP TET • CTET • In-App Gemini AI Self-Updating Platform</small>
+    </div>
+    <div class="top-actions">
+      <button class="btn-ghost" onclick="showView('home')">🏠 హోమ్</button>
+      <button class="btn-ghost" onclick="showView('login')">👤 లాగిన్ / అర్హత</button>
+      <button class="btn-ghost" onclick="showView('admin')">⚙️ అడ్మిన్ & ✨ Gemini AI</button>
+      <button class="btn-ghost" onclick="shareApp()">📤 Share App</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Telugu Voice Assistant Bar -->
+  <div class="voice-bar">
+    <div class="voice-msg" id="voiceBanner">🔊 స్వాగతం! ముందుగా లాగిన్ వివరాలు నమోదు చేస్తే మీకు అర్హత ఉన్న కోర్సులు మరియు ట్యాబ్ సూచనలు ఇస్తాను.</div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="btn-primary" onclick="speakCurrentGuide()">🔊 సూచనలు విను</button>
+      <button onclick="stopVoice()">⏹️ ఆపు</button>
+    </div>
+  </div>
+
+  <!-- Dynamic Custom Cards Container (Injected by In-App Gemini AI when requested) -->
+  <div id="customWidgetsTop"></div>
+
+  <!-- VIEW 1: LOGIN / CANDIDATE PROFILE -->
+  <section id="view-login" class="card">
+    <h2>👤 అభ్యర్థి లాగిన్ & అర్హత వివరాలు</h2>
+    <p style="color:var(--muted); margin-top:-6px;">మీ వివరాలు నమోదు చేయగానే మీకు అర్హత ఉన్న కోర్సులు మాత్రమే హోమ్ స్క్రీన్‌పై కనిపిస్తాయి.</p>
+
+    <div class="grid-2">
+      <div class="form-group">
+        <label for="candName">Name (అభ్యర్థి పేరు) *</label>
+        <input type="text" id="candName" placeholder="ఉదా: రవి కిరణ్" />
+      </div>
+      <div class="form-group">
+        <label for="candPhone">Contact Number (ఫోన్ నంబర్) *</label>
+        <input type="tel" id="candPhone" placeholder="10 అంకెల మొబైల్ నంబర్" />
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
+        <input type="checkbox" id="courseCheck" onchange="toggleCourseDropdown()" />
+        <span>Course (కోర్సు ఎంపిక కోసం ఇక్కడ టిక్ చేయండి) *</span>
+      </label>
+
+      <div id="courseDropBox" class="hidden" style="margin-top:10px;">
+        <label for="candCourse">Select Course (కోర్సు ఎంచుకోండి):</label>
+        <select id="candCourse" onchange="onCourseChange()">
+          <option value="">-- కోర్సు ఎంచుకోండి --</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="subjectDropBox" class="form-group hidden">
+      <label for="candSubject">Select Subject (సబ్జెక్ట్ ఎంచుకోండి):</label>
+      <select id="candSubject"></select>
+    </div>
+
+    <div class="form-group">
+      <label for="candDistrict">District (జిల్లా) *</label>
+      <select id="candDistrict">
+        <option value="">-- జిల్లా ఎంచుకోండి --</option>
+        <option value="Alluri Sitharama Raju">Alluri Sitharama Raju</option>
+        <option value="Anakapalli">Anakapalli</option>
+        <option value="Ananthapuramu">Ananthapuramu</option>
+        <option value="Annamayya">Annamayya</option>
+        <option value="Bapatla">Bapatla</option>
+        <option value="Chittoor">Chittoor</option>
+        <option value="Dr. B.R. Ambedkar Konaseema">Dr. B.R. Ambedkar Konaseema</option>
+        <option value="East Godavari">East Godavari</option>
+        <option value="Eluru">Eluru</option>
+        <option value="Guntur">Guntur</option>
+        <option value="Kakinada">Kakinada</option>
+        <option value="Krishna">Krishna</option>
+        <option value="Kurnool">Kurnool</option>
+        <option value="Markapuram">Markapuram</option>
+        <option value="Nandyal">Nandyal</option>
+        <option value="NTR">NTR</option>
+        <option value="Palnadu">Palnadu</option>
+        <option value="Parvathipuram Manyam">Parvathipuram Manyam</option>
+        <option value="Prakasam">Prakasam</option>
+        <option value="Sri Potti Sriramulu Nellore">Sri Potti Sriramulu Nellore</option>
+        <option value="Sri Sathya Sai">Sri Sathya Sai</option>
+        <option value="Srikakulam">Srikakulam</option>
+        <option value="Tirupati">Tirupati</option>
+        <option value="Visakhapatnam">Visakhapatnam</option>
+        <option value="Vizianagaram">Vizianagaram</option>
+        <option value="West Godavari">West Godavari</option>
+        <option value="YSR Kadapa">YSR Kadapa</option>
+      </select>
+    </div>
+
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <button class="btn-primary" onclick="saveCandidateLogin()">✅ లాగిన్ & నా కోర్సులు చూపించు</button>
+      <button onclick="showView('home')">హోమ్ స్క్రీన్‌కు వెళ్ళు</button>
+    </div>
+  </section>
+
+  <!-- VIEW 2: HOME SCREEN -->
+  <section id="view-home" class="hidden">
+
+    <div class="card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <h2 id="welcomeTitle" style="margin-bottom:4px;">స్వాగతం, అభ్యర్థి!</h2>
+          <div id="candBadges"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button onclick="showView('login')">✏️ అర్హత / కోర్సు మార్చు</button>
+          <button class="btn-accent" onclick="shareApp()">📲 Share</button>
+        </div>
+      </div>
+      <div class="stat-row" id="participantStats"></div>
+    </div>
+
+    <div id="customWidgetsHome"></div>
+
+    <!-- Official Notifications (Rendered ONLY when Link or PDF is provided) -->
+    <div id="notificationsSection" class="card hidden">
+      <h3>📢 అధికారిక పరీక్షా నోటిఫికేషన్లు</h3>
+      <div id="notificationsList" class="grid-2"></div>
+    </div>
+
+    <!-- Eligible Courses & Dedicated Methods Section -->
+    <div class="card">
+      <h3>🎯 మీ అర్హతకు సంబంధించిన కోర్సులు & Methods విభాగం</h3>
+      <p style="color:var(--muted); margin-top:-6px;">అనవసరమైన ట్యాబ్‌లు లేకుండా మీరు ఎంచుకున్న కోర్సు మరియు ప్రత్యేక Methods విభాగం మాత్రమే ఇక్కడ కనిపిస్తాయి.</p>
+      <div id="eligibleCoursesGrid" class="grid-3"></div>
+    </div>
+
+    <!-- Subject / Study Explorer -->
+    <div id="explorerCard" class="card hidden">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+        <h3 id="explorerTitle" style="margin-bottom:4px;">📚 అధ్యయన విభాగం</h3>
+      </div>
+
+      <div class="tabs" id="modeTabs">
+        <button class="tab-btn active" id="btnModeClass" onclick="setStudyMode('class')">🏫 Class Wise (3rd to Intermediate)</button>
+        <button class="tab-btn" id="btnModeTopic" onclick="setStudyMode('topic')">🧩 Topic Wise (Common Topics)</button>
+      </div>
+
+      <div id="classSelectorBox" style="margin-bottom:14px;">
+        <label style="font-weight:700; display:block; margin-bottom:6px;">తరగతి ఎంచుకోండి (3వ తరగతి నుండి ఇంటర్మీడియట్ వరకు):</label>
+        <div class="tabs" id="classButtons"></div>
+      </div>
+
+      <div id="lessonsList"></div>
+    </div>
+
+    <!-- Lesson Detail & Quiz View -->
+    <div id="lessonDetailCard" class="card hidden">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+        <button onclick="closeLessonDetail()">← వెనుకకు</button>
+        <button class="btn-accent" id="lessonShareBtn">📤 ఈ పాఠం Share</button>
+      </div>
+
+      <h2 id="ldTitle"></h2>
+      <div id="ldMeta" style="margin-bottom:12px;"></div>
+      <div id="ldLinks" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;"></div>
+
+      <div class="tabs">
+        <button class="tab-btn active" id="subTabNotes" onclick="switchLessonSubTab('notes')">📖 నోట్స్ & సారాంశం</button>
+        <button class="tab-btn" id="subTabQuiz" onclick="switchLessonSubTab('quiz')">📝 ప్రాక్టీస్ క్విజ్ (Timer + GF Praise)</button>
+      </div>
+
+      <div id="ldNotesPane">
+        <div id="ldNotesText" style="white-space:pre-wrap; background:#f8fafc; padding:14px; border-radius:10px; border:1px solid #e2e8f0;"></div>
+      </div>
+
+      <div id="ldQuizPane" class="hidden">
+        <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:12px; background:#f8fafc; padding:10px; border-radius:8px;">
+          <label><input type="checkbox" id="optRecall" checked /> Active Recall (ముందు ఆప్షన్లు దాచు)</label>
+          <label><input type="checkbox" id="optGfPraise" checked /> 💕 GF Praise (తెలుగు వాయిస్ & మెసేజ్)</label>
+          <button class="btn-primary" onclick="startLessonQuiz()">🔄 క్విజ్ మళ్ళీ మొదలుపెట్టు</button>
+        </div>
+        <div id="quizPlayArea"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- VIEW 3: ADMIN PANEL WITH IN-APP GEMINI AI BUILDER -->
+  <section id="view-admin" class="card hidden">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+      <h2>⚙️ Admin Panel & ✨ In-App Gemini AI Assistant</h2>
+      <button onclick="showView('home')">🏠 హోమ్‌కు వెళ్ళు</button>
+    </div>
+
+    <div id="adminLockBox">
+      <p>అడ్మిన్ పాస్‌వర్డ్ నమోదు చేయండి (మొదటిసారి మీరే కొత్త పాస్‌వర్డ్ సెట్ చేసుకోవచ్చు):</p>
+      <div style="display:flex; gap:8px; max-width:400px;">
+        <input type="password" id="adminPwdInput" placeholder="అడ్మిన్ పాస్‌వర్డ్" />
+        <button class="btn-primary" onclick="unlockAdmin()">తెరువు</button>
+      </div>
+    </div>
+
+    <div id="adminWorkspace" class="hidden">
+
+      <!-- IN-APP GEMINI AI STUDIO (SOLVES & APPLIES CHANGES RIGHT INSIDE THE APP) -->
+      <div class="ai-studio">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+          <h3 style="margin:0; color:#4c1d95;">✨ Gemini AI Live App Assistant (అక్కడికక్కడే మార్పులు & పరిష్కారం)</h3>
+          <span class="pill purple">No Copy-Paste Needed</span>
+        </div>
+        <p style="font-size:13px; color:#3b0764; margin:6px 0 10px;">
+          మీకు అడ్మిన్ ప్యానెల్‌లో ఏది కనబడకపోయినా, కొత్త సబ్జెక్ట్/కోర్సు/తరగతి కలపాలన్నా, రంగులు లేదా ఫీచర్లు మార్చాలన్నా, లేదా సిలబస్ పేస్ట్ చేసి సబ్‌టాపిక్స్ & క్విజ్ బిట్స్ తయారు చేయాలన్నా కింద తెలుగులో లేదా ఇంగ్లీష్‌లో సూచన ఇవ్వండి — ఇక్కడే వెంటనే అమలు అవుతుంది!
+        </p>
+
+        <div class="grid-2">
+          <div class="form-group" style="margin-bottom:8px;">
+            <label for="geminiApiKey">Gemini API Key (ఐచ్ఛికం - Google AI Studio ఉచిత Key ఇస్తే 100% పూర్తి AI పనిచేస్తుంది; లేకపోయినా Built-in Smart Assistant పనిచేస్తుంది):</label>
+            <input type="password" id="geminiApiKey" placeholder="AIzaSy... (ఒక్కసారి సేవ్ చేస్తే సరిపోతుంది)" onchange="saveGeminiKey()" />
+          </div>
+          <div class="form-group" style="margin-bottom:8px;">
+            <label>త్వరిత ఆదేశాలు (One-Click Commands):</label>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" onclick="quickAiPrompt('కొత్త సబ్జెక్ట్ Psychology కలుపు')">+ కొత్త సబ్జెక్ట్</button>
+              <button type="button" onclick="quickAiPrompt('కొత్త కోర్సు AP DSC PGT కలుపు')">+ కొత్త కోర్సు</button>
+              <button type="button" onclick="quickAiPrompt('యాప్ థీమ్ రంగు ఆకుపచ్చ (Green) లోకి మార్చు')">🎨 రంగు మార్చు</button>
+              <button type="button" onclick="quickAiPrompt('హోమ్ స్క్రీన్‌లో ఒక ముఖ్య గమనిక కార్డు కలుపు')">📌 గమనిక కార్డు</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:8px;">
+          <label for="aiCommandInput">మీ ఆదేశం / సమస్య / సిలబస్ టెక్స్ట్ ఇక్కడ రాయండి:</label>
+          <textarea id="aiCommandInput" rows="3" placeholder="ఉదాహరణకు: 'Perspectives in Education అనే కొత్త సబ్జెక్ట్ కలుపు' లేదా 'ఈ పాఠం పేరా నుండి 5 క్విజ్ ప్రశ్నలు తయారు చేసి జత చేయి' లేదా 'క్విజ్ టైమర్ 45 సెకన్లకు మార్చు'"></textarea>
+        </div>
+
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn-ai" id="btnRunAi" onclick="runInAppGemini()">✨ ఇక్కడే పరిష్కరించు & అమలు చేయి</button>
+          <button type="button" onclick="undoLastAiChange()">↩️ చివరి AI మార్పు వెనక్కి తీసుకో</button>
+        </div>
+
+        <div class="ai-log" id="aiChatLog">
+          <div>🤖 <strong>Gemini AI Assistant సిద్ధంగా ఉంది:</strong> మళ్ళీ బయటికి వెళ్లి కోడ్ కాపీ-పేస్ట్ చేయాల్సిన అవసరం లేదు. మీరు ఇక్కడ ఏమి ఆదేశిస్తే అది నేరుగా ఈ యాప్‌లోనే మార్పు చేసి సేవ్ చేస్తుంది!</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchAdminTab('lesson', this)">➕ పాఠం & PDF/Link జతచేయి</button>
+        <button class="tab-btn" onclick="switchAdminTab('quiz', this)">❓ ప్రశ్నలు & ఆప్షన్లు ఎడిట్</button>
+        <button class="tab-btn" onclick="switchAdminTab('structure', this)">🗂️ కోర్సులు, సబ్జెక్టులు & తరగతులు</button>
+        <button class="tab-btn" onclick="switchAdminTab('notif', this)">📢 నోటిఫికేషన్ Link/PDF</button>
+        <button class="tab-btn" onclick="switchAdminTab('tracker', this)">📊 Active Participants & Sheet Sync</button>
+        <button class="tab-btn" onclick="switchAdminTab('backup', this)">💾 Backup / Reset</button>
+      </div>
+
+      <!-- ADMIN TAB 1: ADD LESSON -->
+      <div id="adm-lesson">
+        <h3>➕ కొత్త పాఠం / సబ్-టాపిక్ (Class-wise & Common Topic Dual Mapping)</h3>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Subject (సబ్జెక్ట్):</label>
+            <select id="admSubject"></select>
+          </div>
+          <div class="form-group">
+            <label>Class (తరగతి - Class Wise కోసం):</label>
+            <select id="admClass"></select>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Common Topic Name (అన్ని తరగతుల ఉమ్మడి టాపిక్ పేరు):</label>
+            <input type="text" id="admCommonTopic" placeholder="ఉదా: కవి పరిచయాలు / సంధులు / కణ నిర్మాణం" />
+          </div>
+          <div class="form-group">
+            <label>Lesson / Sub-topic Name (పాఠం పేరు) *:</label>
+            <input type="text" id="admLessonTitle" placeholder="పాఠం పేరు రాయండి" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>ఏయే కోర్సులలో కనిపించాలి (టిక్ చేయండి):</label>
+          <div class="checkbox-grid" id="admCourseChecks"></div>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-group">
+            <label>Google Drive PDF Link (ఐచ్ఛికం):</label>
+            <input type="url" id="admPdfUrl" placeholder="https://drive.google.com/..." />
+          </div>
+          <div class="form-group">
+            <label>Textbooks Link (ఐచ్ఛికం):</label>
+            <input type="url" id="admBookUrl" placeholder="SCERT / Textbook Link" />
+          </div>
+          <div class="form-group">
+            <label>YouTube Video Link (Optional - ఎప్పుడైనా జత చేయవచ్చు):</label>
+            <input type="url" id="admYtUrl" placeholder="https://youtube.com/... (ఐచ్ఛికం)" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label>మూల గ్రంథం & పేజీ నంబర్ (Book & Page Citation):</label>
+            <input type="text" id="admSourceRef" placeholder="ఉదా: 9వ తరగతి తెలుగు వాచకం, పుట 29-40" />
+          </div>
+          <div class="form-group">
+            <label>నోట్స్ / సారాంశం:</label>
+            <textarea id="admNotes" rows="3" placeholder="మూల గ్రంథంలోని ముఖ్యాంశాలు ఇక్కడ పేస్ట్ చేయండి..."></textarea>
+          </div>
+        </div>
+
+        <button class="btn-primary" onclick="saveAdminLesson()">💾 పాఠం సేవ్ చేయి (Class-wise & Topic-wise రెండింటిలో చేరుతుంది)</button>
+
+        <h4 style="margin-top:20px;">📋 ఇప్పటివరకు జత చేసిన పాఠాలు:</h4>
+        <div id="adminLessonsList"></div>
+      </div>
+
+      <!-- ADMIN TAB 2: QUESTION & OPTION EDITOR -->
+      <div id="adm-quiz" class="hidden">
+        <h3>❓ క్విజ్ ప్రశ్నలు & ఆప్షన్ల ఎడిటర్</h3>
+        <div class="form-group">
+          <label>పాఠం ఎంచుకోండి:</label>
+          <select id="admQuizLessonSelect" onchange="renderAdminQuestions()"></select>
+        </div>
+        <div class="form-group">
+          <label>ప్రశ్న (Question):</label>
+          <input type="text" id="qInput" placeholder="ప్రశ్న రాయండి" />
+        </div>
+        <div class="grid-2">
+          <div class="form-group"><label>Option A:</label><input type="text" id="optA" /></div>
+          <div class="form-group"><label>Option B:</label><input type="text" id="optB" /></div>
+          <div class="form-group"><label>Option C:</label><input type="text" id="optC" /></div>
+          <div class="form-group"><label>Option D:</label><input type="text" id="optD" /></div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>సరైన సమాధానం:</label>
+            <select id="qCorrect">
+              <option value="0">Option A</option>
+              <option value="1">Option B</option>
+              <option value="2">Option C</option>
+              <option value="3">Option D</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>మూల గ్రంథం & పేజీ వివరణ:</label>
+            <input type="text" id="qSource" placeholder="ఉదా: పుట 30 ప్రకారం..." />
+          </div>
+        </div>
+        <button class="btn-primary" onclick="saveAdminQuestion()">➕ ప్రశ్న సేవ్ చేయి</button>
+        <div id="adminQuestionsList" style="margin-top:16px;"></div>
+      </div>
+
+      <!-- ADMIN TAB 3: DYNAMIC STRUCTURE MANAGER (COURSES, SUBJECTS, CLASSES, TIMER) -->
+      <div id="adm-structure" class="hidden">
+        <h3>🗂️ కోర్సులు, సబ్జెక్టులు, తరగతులు & సెట్టింగ్స్</h3>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>కొత్త కోర్సు పేరు కలపండి:</label>
+            <div style="display:flex; gap:6px;">
+              <input type="text" id="newCourseInput" placeholder="ఉదా: AP DSC PGT" />
+              <button class="btn-primary" onclick="addStructureItem('courses', 'newCourseInput')">కలుపు</button>
+            </div>
+            <div id="listCoursesChips" style="margin-top:8px;"></div>
+          </div>
+          <div class="form-group">
+            <label>కొత్త సబ్జెక్ట్ పేరు కలపండి:</label>
+            <div style="display:flex; gap:6px;">
+              <input type="text" id="newSubjectInput" placeholder="ఉదా: Educational Psychology" />
+              <button class="btn-primary" onclick="addStructureItem('subjects', 'newSubjectInput')">కలుపు</button>
+            </div>
+            <div id="listSubjectsChips" style="margin-top:8px;"></div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>కొత్త తరగతి / స్థాయి కలపండి:</label>
+            <div style="display:flex; gap:6px;">
+              <input type="text" id="newClassInput" placeholder="ఉదా: Degree / B.Ed" />
+              <button class="btn-primary" onclick="addStructureItem('classes', 'newClassInput')">కలుపు</button>
+            </div>
+            <div id="listClassesChips" style="margin-top:8px;"></div>
+          </div>
+          <div class="form-group">
+            <label>క్విజ్ టైమర్ (సెకన్లు):</label>
+            <div style="display:flex; gap:6px;">
+              <input type="number" id="quizSecondsInput" min="10" max="300" value="30" />
+              <button class="btn-primary" onclick="saveQuizSeconds()">సేవ్</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADMIN TAB 4: NOTIFICATIONS -->
+      <div id="adm-notif" class="hidden">
+        <h3>📢 అధికారిక నోటిఫికేషన్ జోడింపు (Link లేదా PDF తప్పనిసరి)</h3>
+        <div class="grid-2">
+          <div class="form-group"><label>నోటిఫికేషన్ పేరు *:</label><input type="text" id="nTitle" placeholder="ఉదా: AP DSC నోటిఫికేషన్" /></div>
+          <div class="form-group"><label>Official Link లేదా Google Drive PDF Link *:</label><input type="url" id="nLink" placeholder="https://..." /></div>
+        </div>
+        <div class="grid-3">
+          <div class="form-group"><label>మొత్తం పోస్టుల సంఖ్య:</label><input type="text" id="nTotalPosts" /></div>
+          <div class="form-group"><label>అర్హత పోస్టుల సంఖ్య:</label><input type="text" id="nEligiblePosts" /></div>
+          <div class="form-group"><label>Application Last Date:</label><input type="text" id="nLastDate" placeholder="DD-MM-YYYY" /></div>
+          <div class="form-group"><label>Hall Ticket Release Date:</label><input type="text" id="nHallTicket" placeholder="DD-MM-YYYY" /></div>
+          <div class="form-group"><label>Exam Date:</label><input type="text" id="nExamDate" placeholder="DD-MM-YYYY" /></div>
+        </div>
+        <button class="btn-primary" onclick="saveNotification()">📢 నోటిఫికేషన్ ప్రచురించు</button>
+        <div id="adminNotifList" style="margin-top:16px;"></div>
+      </div>
+
+      <!-- ADMIN TAB 5: TRACKER -->
+      <div id="adm-tracker" class="hidden">
+        <h3>📊 Active Participants & Google Sheet లైవ్ ట్రాకింగ్</h3>
+        <div class="form-group">
+          <label>Google Apps Script Webhook URL (ఐచ్ఛికం):</label>
+          <input type="url" id="webhookUrlInput" placeholder="https://script.google.com/macros/s/.../exec" />
+        </div>
+        <button class="btn-primary" onclick="saveWebhook()">💾 Webhook సేవ్ చేయి</button>
+        <div id="participantLogsBox" style="margin-top:16px;"></div>
+      </div>
+
+      <!-- ADMIN TAB 6: BACKUP -->
+      <div id="adm-backup" class="hidden">
+        <h3>💾 డేటా బ్యాకప్ & రీసెట్</h3>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+          <button class="btn-primary" onclick="exportBackup()">⬇️ JSON బ్యాకప్ డౌన్‌లోడ్</button>
+          <button class="btn-danger" onclick="clearAllData()">🗑️ మొత్తం డేటా క్లియర్ చేయి</button>
+        </div>
+        <div class="form-group">
+          <label>JSON బ్యాకప్ పేస్ట్ చేసి Import చేయండి:</label>
+          <textarea id="importJsonBox" rows="4" placeholder='{"lessons": [...]}'></textarea>
+        </div>
+        <button class="btn-accent" onclick="importBackup()">⬆️ Import Data</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  Ravi_sir_dsc • 100% Dynamic Self-Updating AI Platform • Mobile & Desktop PWA Ready
+</footer>
+
+<script>
+  const STORAGE_KEY = 'ravi_sir_dsc_v3_data';
+  const USER_KEY = 'ravi_sir_dsc_v3_user';
+  const PWD_KEY = 'ravi_sir_dsc_v3_pwd';
+  const AI_KEY_STORAGE = 'ravi_sir_dsc_gemini_key';
+
+  const DEFAULT_DATA = {
+    courses: [
+      'AP DSC School Assistant',
+      'AP DSC SGT',
+      'AP DSC TGT',
+      'AP TET Paper 1',
+      'AP TET Paper 2',
+      'C TET Paper 1',
+      'C TET Paper 2'
+    ],
+    subjects: [
+      'Telugu', 'Hindi', 'English', 'Mathematics',
+      'Physical Science', 'Biological Science', 'Social',
+      'Perspectives & Psychology', 'GK & Current Affairs', 'Methods'
+    ],
+    classes: [
+      '3rd Class', '4th Class', '5th Class', '6th Class',
+      '7th Class', '8th Class', '9th Class', '10th Class', 'Intermediate'
+    ],
+    quizSeconds: 30,
+    themePrimary: '#1e3a8a',
+    themeLight: '#2563eb',
+    customWidgets: [],
+    lessons: [],
+    notifications: [],
+    participants: [],
+    webhookUrl: ''
+  };
+
+  const GF_RIGHT = [
+    "అయ్యో బాబూ, ఒక్క సెకనులోనే కరెక్ట్ ఆన్సర్ చెప్పేశావా? నిజంగా నువ్వు సూపర్ స్మార్ట్ కదా!",
+    "వావ్, సూపర్ కదా! ఇలాగే ప్రతి సమాధానం కరెక్ట్‌గా చెప్పేయ్, ఈసారి జాబ్ మనదే!",
+    "అబ్బా, ఎంత వేగంగా పట్టేశావో! నాకు చాలా హ్యాపీగా ఉంది బాబూ!"
+  ];
+  const GF_WRONG = [
+    "అయ్యో, కొంచెం కన్ఫ్యూజ్ అయ్యావా? పర్వాలేదులే బాబూ, నేనున్నాను కదా — నెక్స్ట్ బిట్ కచ్చితంగా కొట్టేస్తావు!",
+    "జస్ట్ మిస్ కదా? అయినా నువ్వు చాలా బాగా ప్రయత్నిస్తున్నావు, ఒకసారి మూల గ్రంథం చూసుకుందాం!",
+    "పర్వాలేదులే, ఒకటి తప్పు పోతేనేం — మనం తగ్గేదేలే, నెక్స్ట్ ప్రశ్న కరెక్ట్ చేద్దాం!"
+  ];
+
+  let appData = Object.assign({}, DEFAULT_DATA, JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'));
+  let undoSnapshot = null;
+  let currentUser = JSON.parse(localStorage.getItem(USER_KEY) || 'null');
+  let activeSubject = '';
+  let studyMode = 'class';
+  let selectedClass = appData.classes[0] || '3rd Class';
+  let currentLessonId = null;
+  let quizPool = [];
+  let quizIdx = 0;
+  let quizScore = 0;
+  let quizTimer = null;
+  let timeLeft = appData.quizSeconds || 30;
+  let qAnswered = false;
+  let latestGuideText = "స్వాగతం! ముందుగా లాగిన్ వివరాలు నమోదు చేస్తే మీకు అర్హత ఉన్న కోర్సులు మరియు ట్యాబ్ సూచనలు ఇస్తాను.";
+
+  function persist() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+    applyThemeAndWidgets();
+    syncDynamicDropdowns();
+  }
+
+  function applyThemeAndWidgets() {
+    document.documentElement.style.setProperty('--primary', appData.themePrimary || '#1e3a8a');
+    document.documentElement.style.setProperty('--primary-light', appData.themeLight || '#2563eb');
+    const headerEl = document.querySelector('header');
+    if (headerEl) {
+      headerEl.style.background = `linear-gradient(135deg, ${appData.themePrimary || '#1e3a8a'}, ${appData.themeLight || '#2563eb'})`;
+    }
+
+    const topBox = document.getElementById('customWidgetsTop');
+    const homeBox = document.getElementById('customWidgetsHome');
+    const widgets = appData.customWidgets || [];
+    const renderW = (w) => `
+      <div class="card" style="border-left:5px solid var(--primary);">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <h3 style="margin:0;">${w.title}</h3>
+          <button style="padding:4px 8px; font-size:12px;" onclick="removeCustomWidget('${w.id}')">✕</button>
+        </div>
+        <div style="margin-top:8px; white-space:pre-wrap;">${w.body}</div>
+      </div>
+    `;
+    topBox.innerHTML = widgets.filter(w => w.position === 'top').map(renderW).join('');
+    homeBox.innerHTML = widgets.filter(w => w.position !== 'top').map(renderW).join('');
+  }
+
+  function removeCustomWidget(id) {
+    appData.customWidgets = (appData.customWidgets || []).filter(w => w.id !== id);
+    persist();
+  }
+
+  function syncDynamicDropdowns() {
+    // Login Course dropdown
+    const candCourse = document.getElementById('candCourse');
+    if (candCourse) {
+      const prev = candCourse.value;
+      candCourse.innerHTML = `<option value="">-- కోర్సు ఎంచుకోండి --</option>` +
+        appData.courses.map(c => `<option value="${c}">${c}</option>`).join('');
+      if (prev) candCourse.value = prev;
+    }
+
+    // Login Subject dropdown (excluding Methods)
+    const candSub = document.getElementById('candSubject');
+    if (candSub) {
+      const prev = candSub.value;
+      const contentSubs = appData.subjects.filter(s => s !== 'Methods');
+      candSub.innerHTML = `<option value="">-- సబ్జెక్ట్ ఎంచుకోండి --</option>` +
+        contentSubs.map(s => `<option value="${s}">${s}</option>`).join('');
+      if (prev) candSub.value = prev;
+    }
+
+    // Admin Subject dropdown
+    const admSub = document.getElementById('admSubject');
+    if (admSub) {
+      const prev = admSub.value;
+      admSub.innerHTML = appData.subjects.map(s => `<option value="${s}">${s}</option>`).join('');
+      if (prev && appData.subjects.includes(prev)) admSub.value = prev;
+    }
+
+    // Admin Class dropdown
+    const admCls = document.getElementById('admClass');
+    if (admCls) {
+      const prev = admCls.value;
+      admCls.innerHTML = appData.classes.map(c => `<option value="${c}">${c}</option>`).join('');
+      if (prev && appData.classes.includes(prev)) admCls.value = prev;
+    }
+
+    // Admin Course checkboxes
+    const admChecks = document.getElementById('admCourseChecks');
+    if (admChecks) {
+      admChecks.innerHTML = appData.courses.map(c => `
+        <label><input type="checkbox" value="${c}" checked /> ${c}</label>
+      `).join('');
+    }
+  }
+
+  function speakText(txt) {
+    latestGuideText = txt;
+    document.getElementById('voiceBanner').textContent = "🔊 " + txt;
+    if (!('speechSynthesis' in window)) return;
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'te-IN';
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  function speakCurrentGuide() { speakText(latestGuideText); }
+  function stopVoice() { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); }
+
+  function showView(view) {
+    ['login', 'home', 'admin'].forEach(v => {
+      document.getElementById('view-' + v).classList.add('hidden');
+    });
+    document.getElementById('view-' + view).classList.remove('hidden');
+    if (view === 'home') renderHome();
+    if (view === 'admin') renderAdminLists();
+  }
+
+  function toggleCourseDropdown() {
+    const checked = document.getElementById('courseCheck').checked;
+    document.getElementById('courseDropBox').classList.toggle('hidden', !checked);
+    if (!checked) document.getElementById('subjectDropBox').classList.add('hidden');
+  }
+
+  function onCourseChange() {
+    const c = document.getElementById('candCourse').value;
+    const needsSub = (c === 'AP DSC School Assistant' || c === 'AP DSC TGT' || c.includes('PGT'));
+    document.getElementById('subjectDropBox').classList.toggle('hidden', !needsSub);
+  }
+
+  function logParticipantEvent(action, detail) {
+    const entry = {
+      name: currentUser ? currentUser.name : 'Guest',
+      phone: currentUser ? currentUser.phone : '',
+      course: currentUser ? currentUser.course : '',
+      subject: currentUser ? currentUser.subject : '',
+      district: currentUser ? currentUser.district : '',
+      action,
+      detail,
+      time: new Date().toLocaleString('te-IN')
+    };
+    appData.participants.unshift(entry);
+    if (appData.participants.length > 200) appData.participants.length = 200;
+    persist();
+
+    if (appData.webhookUrl) {
+      fetch(appData.webhookUrl, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(entry)
+      }).catch(() => {});
+    }
+  }
+
+  function saveCandidateLogin() {
+    const name = document.getElementById('candName').value.trim();
+    const phone = document.getElementById('candPhone').value.trim();
+    const courseChecked = document.getElementById('courseCheck').checked;
+    const course = courseChecked ? document.getElementById('candCourse').value : '';
+    const needsSub = (course === 'AP DSC School Assistant' || course === 'AP DSC TGT' || course.includes('PGT'));
+    const subject = needsSub ? document.getElementById('candSubject').value : '';
+    const district = document.getElementById('candDistrict').value;
+
+    if (!name || !phone || !course || !district) {
+      alert('దయచేసి Name, Contact Number, Course మరియు District వివరాలు పూర్తి చేయండి.');
+      return;
+    }
+    if (needsSub && !subject) {
+      alert('దయచేసి Select Subject నుండి మీ సబ్జెక్ట్ ఎంచుకోండి.');
+      return;
+    }
+
+    currentUser = { name, phone, course, subject, district };
+    localStorage.setItem(USER_KEY, JSON.stringify(currentUser));
+    logParticipantEvent('Login / Visit', `${course} ${subject ? '(' + subject + ')' : ''} - ${district}`);
+
+    const subPart = subject ? ` (${subject})` : '';
+    const guide = `నమస్కారం ${name} గారు! మీరు ${course}${subPart} మరియు Methods విభాగాలకు అర్హులు. పరీక్ష రాయడానికి కింద ఉన్న మీ కోర్సు లేదా Methods కార్డుపై నొక్కి Class Wise లేదా Topic Wise పాఠాలను ఎంచుకోండి.`;
+    showView('home');
+    speakText(guide);
+  }
+
+  function renderHome() {
+    if (!currentUser) {
+      showView('login');
+      return;
+    }
+
+    document.getElementById('welcomeTitle').textContent = `స్వాగతం, ${currentUser.name}!`;
+    document.getElementById('candBadges').innerHTML = `
+      <span class="pill">${currentUser.course}</span>
+      ${currentUser.subject ? `<span class="pill green">${currentUser.subject}</span>` : ''}
+      <span class="pill pink">📍 ${currentUser.district}</span>
+    `;
+
+    const uniqueUsers = new Set(appData.participants.map(p => p.phone || p.name)).size;
+    const quizAttempts = appData.participants.filter(p => p.action === 'Quiz Completed').length;
+    document.getElementById('participantStats').innerHTML = `
+      <div class="stat-chip">👥 Active / Logged Participants: <strong>${Math.max(uniqueUsers, 1)}</strong></div>
+      <div class="stat-chip">📝 పూర్తి చేసిన క్విజ్‌లు: <strong>${quizAttempts}</strong></div>
+      <div class="stat-chip">📚 అందుబాటులో ఉన్న పాఠాలు: <strong>${appData.lessons.length}</strong></div>
+    `;
+
+    const validNotifs = appData.notifications.filter(n => n.link && n.link.trim() !== '');
+    const notifSec = document.getElementById('notificationsSection');
+    if (validNotifs.length > 0) {
+      notifSec.classList.remove('hidden');
+      document.getElementById('notificationsList').innerHTML = validNotifs.map(n => `
+        <div class="course-card">
+          <div>
+            <strong>${n.title}</strong>
+            <div style="font-size:13px; color:var(--muted); margin-top:6px;">
+              ${n.totalPosts ? `<div>📌 మొత్తం పోస్టులు: <strong>${n.totalPosts}</strong></div>` : ''}
+              ${n.eligiblePosts ? `<div>✅ అర్హత పోస్టులు: <strong>${n.eligiblePosts}</strong></div>` : ''}
+              ${n.lastDate ? `<div>🗓️ Application Last Date: <strong>${n.lastDate}</strong></div>` : ''}
+              ${n.hallTicket ? `<div>🎫 Hall Ticket Release: <strong>${n.hallTicket}</strong></div>` : ''}
+              ${n.examDate ? `<div>✍️ Exam Date: <strong>${n.examDate}</strong></div>` : ''}
+            </div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a href="${n.link}" target="_blank" rel="noopener"><button class="btn-primary">🔗 Official Link / PDF</button></a>
+            <button onclick="shareText('${n.title} - ${n.link}')">📤 Share</button>
+          </div>
+        </div>
+      `).join('');
+    } else {
+      notifSec.classList.add('hidden');
+    }
+
+    const grid = document.getElementById('eligibleCoursesGrid');
+    let cardsHtml = '';
+    const isSingleSub = (currentUser.course === 'AP DSC School Assistant' || currentUser.course === 'AP DSC TGT' || currentUser.course.includes('PGT'));
+
+    if (isSingleSub && currentUser.subject) {
+      cardsHtml += `
+        <div class="course-card">
+          <div>
+            <span class="pill">${currentUser.course}</span>
+            <h4 style="margin:8px 0 4px;">${currentUser.subject} (Content)</h4>
+            <p style="font-size:13px; color:var(--muted); margin:0;">Class-wise & Topic-wise పాఠాలు మరియు క్విజ్.</p>
+          </div>
+          <button class="btn-primary" onclick="openSubjectExplorer('${currentUser.subject}')">📂 ${currentUser.subject} తెరువు</button>
+        </div>
+      `;
+    } else {
+      const subs = appData.subjects.filter(s => s !== 'Methods');
+      subs.forEach(sub => {
+        cardsHtml += `
+          <div class="course-card">
+            <div>
+              <span class="pill">${currentUser.course}</span>
+              <h4 style="margin:8px 0 4px;">${sub}</h4>
+              <p style="font-size:13px; color:var(--muted); margin:0;">Class Wise & Topic Wise పాఠాలు మరియు ప్రాక్టీస్ క్విజ్.</p>
+            </div>
+            <button class="btn-primary" onclick="openSubjectExplorer('${sub}')">📂 ${sub} తెరువు</button>
+          </div>
+        `;
+      });
+    }
+
+    cardsHtml += `
+      <div class="course-card methods-card">
+        <div>
+          <span class="pill green">ప్రత్యేక విభాగం</span>
+          <h4 style="margin:8px 0 4px;">🎓 Methods (బోధనా పద్ధతులు)</h4>
+          <p style="font-size:13px; color:var(--muted); margin:0;">${currentUser.subject ? currentUser.subject + ' మెథడాలజీ' : 'అన్ని సబ్జెక్టుల బోధనా పద్ధతులు'} మరియు పెడగాజీ ప్రాక్టీస్.</p>
+        </div>
+        <button class="btn-accent" onclick="openSubjectExplorer('Methods')">📘 Methods తెరువు</button>
+      </div>
+    `;
+
+    grid.innerHTML = cardsHtml;
+  }
+
+  function openSubjectExplorer(sub) {
+    activeSubject = sub;
+    document.getElementById('lessonDetailCard').classList.add('hidden');
+    document.getElementById('explorerCard').classList.remove('hidden');
+    document.getElementById('explorerTitle').textContent = `📚 ${sub} — అధ్యయన విభాగం`;
+    if (!appData.classes.includes(selectedClass)) selectedClass = appData.classes[0] || '3rd Class';
+    setStudyMode('class');
+    speakText(`${sub} విభాగం తెరవబడింది. తరగతుల వారీగా చదవడానికి Class Wise లేదా అన్ని తరగతుల ఉమ్మడి అంశాల కోసం Topic Wise ఎంచుకోండి.`);
+  }
+
+  function setStudyMode(mode) {
+    studyMode = mode;
+    document.getElementById('btnModeClass').classList.toggle('active', mode === 'class');
+    document.getElementById('btnModeTopic').classList.toggle('active', mode === 'topic');
+    document.getElementById('classSelectorBox').classList.toggle('hidden', mode !== 'class');
+
+    if (mode === 'class') {
+      document.getElementById('classButtons').innerHTML = appData.classes.map(c => `
+        <button class="tab-btn ${c === selectedClass ? 'active' : ''}" onclick="selectClass('${c}')">${c}</button>
+      `).join('');
+    }
+    renderExplorerLessons();
+  }
+
+  function selectClass(c) {
+    selectedClass = c;
+    setStudyMode('class');
+  }
+
+  function renderExplorerLessons() {
+    const box = document.getElementById('lessonsList');
+    let matched = appData.lessons.filter(l =>
+      l.subject === activeSubject &&
+      (!l.courses || l.courses.includes(currentUser.course))
+    );
+
+    if (studyMode === 'class') {
+      matched = matched.filter(l => l.className === selectedClass);
+      if (matched.length === 0) {
+        box.innerHTML = `<p style="color:var(--muted);"><strong>${selectedClass} — ${activeSubject}</strong> లో ఇంకా పాఠాలు జత చేయబడలేదు.</p>`;
+        return;
+      }
+      box.innerHTML = matched.map(l => lessonRowHtml(l)).join('');
+    } else {
+      if (matched.length === 0) {
+        box.innerHTML = `<p style="color:var(--muted);"><strong>${activeSubject}</strong> లో Common Topics ఇంకా జత చేయబడలేదు.</p>`;
+        return;
+      }
+      const groups = {};
+      matched.forEach(l => {
+        const key = (l.commonTopic && l.commonTopic.trim()) ? l.commonTopic.trim() : 'ఇతర ఉమ్మడి అంశాలు';
+        if (!groups[key]) groups[key] = [];
+        groups[key].push(l);
+      });
+      box.innerHTML = Object.keys(groups).map(topicName => `
+        <div style="margin-bottom:14px; border:1px solid #cbd5e1; border-radius:10px; padding:12px;">
+          <h4 style="margin:0 0 8px; color:var(--primary);">🧩 Common Topic: ${topicName}</h4>
+          ${groups[topicName].map(l => lessonRowHtml(l)).join('')}
+        </div>
+      `).join('');
+    }
+  }
+
+  function lessonRowHtml(l) {
+    return `
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; padding:10px; border-bottom:1px solid #e2e8f0;">
+        <div>
+          <strong>${l.title}</strong>
+          <div style="font-size:12px; color:var(--muted);">
+            ${l.className} ${l.commonTopic ? `• ${l.commonTopic}` : ''} ${l.sourceRef ? `• 📖 ${l.sourceRef}` : ''}
+          </div>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          ${l.ytUrl ? `<a href="${l.ytUrl}" target="_blank" rel="noopener"><button class="btn-danger">▶ YouTube</button></a>` : ''}
+          <button class="btn-primary" onclick="openLessonDetail('${l.id}')">📖 చదువు & క్విజ్ రాయి</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function openLessonDetail(id) {
+    const l = appData.lessons.find(x => x.id === id);
+    if (!l) return;
+    currentLessonId = id;
+    document.getElementById('explorerCard').classList.add('hidden');
+    document.getElementById('lessonDetailCard').classList.remove('hidden');
+
+    document.getElementById('ldTitle').textContent = l.title;
+    document.getElementById('ldMeta').innerHTML = `
+      <span class="pill">${l.subject}</span>
+      <span class="pill green">${l.className}</span>
+      ${l.commonTopic ? `<span class="pill pink">${l.commonTopic}</span>` : ''}
+      ${l.sourceRef ? `<span class="pill">మూలం: ${l.sourceRef}</span>` : ''}
+    `;
+
+    let linksHtml = '';
+    if (l.ytUrl) linksHtml += `<a href="${l.ytUrl}" target="_blank" rel="noopener"><button class="btn-danger">▶ YouTube వీడియో పాఠం</button></a>`;
+    if (l.pdfUrl) linksHtml += `<a href="${l.pdfUrl}" target="_blank" rel="noopener"><button class="btn-primary">📄 Google Drive PDF</button></a>`;
+    if (l.bookUrl) linksHtml += `<a href="${l.bookUrl}" target="_blank" rel="noopener"><button class="btn-accent">📚 Textbook Link</button></a>`;
+    document.getElementById('ldLinks').innerHTML = linksHtml;
+
+    document.getElementById('ldNotesText').textContent = l.notes || 'ఈ పాఠానికి నోట్స్ ఇంకా జత చేయబడలేదు.';
+    document.getElementById('lessonShareBtn').onclick = () => shareText(`Ravi_sir_dsc - ${l.title} (${l.subject}, ${l.className}) ${l.ytUrl || window.location.href}`);
+    switchLessonSubTab('notes');
+  }
+
+  function closeLessonDetail() {
+    clearInterval(quizTimer);
+    document.getElementById('lessonDetailCard').classList.add('hidden');
+    document.getElementById('explorerCard').classList.remove('hidden');
+  }
+
+  function switchLessonSubTab(tab) {
+    document.getElementById('subTabNotes').classList.toggle('active', tab === 'notes');
+    document.getElementById('subTabQuiz').classList.toggle('active', tab === 'quiz');
+    document.getElementById('ldNotesPane').classList.toggle('hidden', tab !== 'notes');
+    document.getElementById('ldQuizPane').classList.toggle('hidden', tab !== 'quiz');
+    if (tab === 'quiz') startLessonQuiz();
+    else clearInterval(quizTimer);
+  }
+
+  function startLessonQuiz() {
+    clearInterval(quizTimer);
+    const l = appData.lessons.find(x => x.id === currentLessonId);
+    const area = document.getElementById('quizPlayArea');
+    if (!l || !l.questions || l.questions.length === 0) {
+      area.innerHTML = `<p style="color:var(--muted);">ఈ పాఠానికి ఇంకా క్విజ్ ప్రశ్నలు జత చేయబడలేదు. Admin Panel లోని Gemini AI లేదా ప్రశ్నల ఎడిటర్ ద్వారా జత చేయవచ్చు.</p>`;
+      return;
+    }
+    quizPool = [...l.questions];
+    quizIdx = 0;
+    quizScore = 0;
+    renderQuizQuestion();
+  }
+
+  function renderQuizQuestion() {
+    clearInterval(quizTimer);
+    qAnswered = false;
+    timeLeft = appData.quizSeconds || 30;
+    const qObj = quizPool[quizIdx];
+    const recall = document.getElementById('optRecall').checked;
+    const area = document.getElementById('quizPlayArea');
+
+    area.innerHTML = `
+      <div style="display:flex; justify-content:space-between; font-weight:700; background:#eff6ff; padding:10px; border-radius:8px; margin-bottom:12px;">
+        <span>ప్రశ్న ${quizIdx + 1} / ${quizPool.length}</span>
+        <span>స్కోర్: ${quizScore}</span>
+        <span id="qTimer">సమయం: ${timeLeft}s</span>
+      </div>
+      <div style="font-size:17px; font-weight:700; margin-bottom:12px;">${qObj.q}</div>
+      ${recall ? `<button class="btn-primary" id="btnReveal" onclick="revealQuizOpts()" style="margin-bottom:10px;">👁️ ఆప్షన్లు చూపించు (Active Recall)</button>` : ''}
+      <div id="qOptsWrap" class="${recall ? 'hidden' : ''}">
+        ${qObj.opts.map((o, i) => `
+          <button class="opt-btn" id="qOpt_${i}" onclick="submitQuizAns(${i})">${String.fromCharCode(65 + i)}) ${o}</button>
+        `).join('')}
+      </div>
+      <div id="qFeedback" class="hidden" style="margin-top:12px;"></div>
+      <button class="btn-primary hidden" id="btnNextQ" onclick="nextQuizQ()" style="margin-top:12px;">తదుపరి ప్రశ్న →</button>
+    `;
+
+    quizTimer = setInterval(() => {
+      timeLeft--;
+      const el = document.getElementById('qTimer');
+      if (el) el.textContent = `సమయం: ${timeLeft}s`;
+      if (timeLeft <= 0) {
+        clearInterval(quizTimer);
+        if (!qAnswered) submitQuizAns(-1);
+      }
+    }, 1000);
+  }
+
+  function revealQuizOpts() {
+    const rev = document.getElementById('btnReveal');
+    if (rev) rev.classList.add('hidden');
+    document.getElementById('qOptsWrap').classList.remove('hidden');
+  }
+
+  function submitQuizAns(chosen) {
+    if (qAnswered) return;
+    qAnswered = true;
+    clearInterval(quizTimer);
+    revealQuizOpts();
+
+    const qObj = quizPool[quizIdx];
+    const isRight = chosen === qObj.ans;
+    if (isRight) quizScore++;
+
+    document.getElementById('qOpt_' + qObj.ans).classList.add('correct');
+    if (!isRight && chosen >= 0) {
+      document.getElementById('qOpt_' + chosen).classList.add('wrong');
+    }
+
+    const gfOn = document.getElementById('optGfPraise').checked;
+    const gfLine = isRight
+      ? GF_RIGHT[Math.floor(Math.random() * GF_RIGHT.length)]
+      : GF_WRONG[Math.floor(Math.random() * GF_WRONG.length)];
+
+    const fb = document.getElementById('qFeedback');
+    fb.classList.remove('hidden');
+    fb.innerHTML = `
+      <div style="padding:12px; border-radius:8px; background:#fefce8; border:1px solid #fde047;">
+        <strong>${isRight ? '✅ సరైన సమాధానం!' : '❌ సరిచూసుకోండి:'}</strong>
+        ${qObj.source ? `<div style="margin-top:4px; font-size:13px;">📖 మూలం: ${qObj.source}</div>` : ''}
+        ${gfOn ? `<div class="gf-box">💕 ${gfLine}</div>` : ''}
+      </div>
+    `;
+    document.getElementById('btnNextQ').classList.remove('hidden');
+    if (gfOn) speakText(gfLine);
+  }
+
+  function nextQuizQ() {
+    quizIdx++;
+    if (quizIdx < quizPool.length) {
+      renderQuizQuestion();
+    } else {
+      const l = appData.lessons.find(x => x.id === currentLessonId);
+      logParticipantEvent('Quiz Completed', `${l ? l.title : ''}: ${quizScore}/${quizPool.length}`);
+      document.getElementById('quizPlayArea').innerHTML = `
+        <div style="text-align:center; padding:16px; background:#f0fdf4; border-radius:12px; border:1px solid #86efac;">
+          <h3>🎉 క్విజ్ పూర్తయింది!</h3>
+          <p style="font-size:18px;">మీ స్కోర్: <strong>${quizScore} / ${quizPool.length}</strong></p>
+          <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+            <button class="btn-accent" onclick="shareText('Ravi_sir_dsc (${currentUser.name} - ${currentUser.district}): ${l.title} క్విజ్‌లో ${quizScore}/${quizPool.length} మార్కులు సాధించాను!')">📲 WhatsApp లో స్కోర్ పంపు</button>
+            <button class="btn-primary" onclick="startLessonQuiz()">🔄 మళ్ళీ రాయి</button>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  // ==================== IN-APP GEMINI AI ENGINE ====================
+  function saveGeminiKey() {
+    const k = document.getElementById('geminiApiKey').value.trim();
+    localStorage.setItem(AI_KEY_STORAGE, k);
+  }
+
+  function quickAiPrompt(txt) {
+    document.getElementById('aiCommandInput').value = txt;
+    runInAppGemini();
+  }
+
+  function appendAiLog(html) {
+    const log = document.getElementById('aiChatLog');
+    const div = document.createElement('div');
+    div.style.borderTop = '1px solid #ede9fe';
+    div.style.paddingTop = '8px';
+    div.style.marginTop = '8px';
+    div.innerHTML = html;
+    log.prepend(div);
+  }
+
+  function undoLastAiChange() {
+    if (!undoSnapshot) {
+      alert('వెనక్కి తీసుకోవడానికి AI మార్పు ఏదీ లేదు.');
+      return;
+    }
+    appData = JSON.parse(undoSnapshot);
+    undoSnapshot = null;
+    persist();
+    renderAdminLists();
+    appendAiLog('↩️ <strong>చివరి AI మార్పు వెనక్కి తీసుకోబడింది.</strong>');
+  }
+
+  async function runInAppGemini() {
+    const cmd = document.getElementById('aiCommandInput').value.trim();
+    if (!cmd) {
+      alert('దయచేసి Gemini AI కి మీ ఆదేశం లేదా సమస్య రాయండి.');
+      return;
+    }
+
+    const btn = document.getElementById('btnRunAi');
+    btn.disabled = true;
+    btn.textContent = '⏳ Gemini AI పరిష్కరిస్తోంది...';
+
+    undoSnapshot = JSON.stringify(appData);
+    const apiKey = (document.getElementById('geminiApiKey').value || localStorage.getItem(AI_KEY_STORAGE) || '').trim();
+
+    if (apiKey) {
+      try {
+        const systemInstruction = `You are the live in-app builder and admin assistant for "Ravi_sir_dsc".
+The user gives instructions in Telugu or English to modify the live app state directly without external code editing.
+Current app state summary:
+- courses: ${JSON.stringify(appData.courses)}
+- subjects: ${JSON.stringify(appData.subjects)}
+- classes: ${JSON.stringify(appData.classes)}
+- quizSeconds: ${appData.quizSeconds}
+- lessons count: ${appData.lessons.length}
+
+Return ONLY valid JSON (no markdown fences) with this structure:
+{
+  "replyTelugu": "Clear Telugu confirmation of what was fixed/added",
+  "addCourses": [],
+  "addSubjects": [],
+  "addClasses": [],
+  "setQuizSeconds": null,
+  "setTheme": null,
+  "addWidget": null,
+  "addLessons": []
+}
+Where:
+- "setTheme": {"primary": "#hex", "light": "#hex"} if color change requested.
+- "addWidget": {"title": "...", "body": "...", "position": "top"|"home"} if a custom notice/card/section on screen is requested.
+- "addLessons": array of {"subject":"...","className":"...","commonTopic":"...","title":"...","notes":"...","sourceRef":"...","questions":[{"q":"...","opts":["A","B","C","D"],"ans":0,"source":"..."}]} if user pasted syllabus/lesson text or asked to split into subtopics/questions.`;
+
+        const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: systemInstruction + "\n\nUser Command:\n" + cmd }] }]
+          })
+        });
+
+        const data = await resp.json();
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        const cleanJson = rawText.replace(/```json|```/gi, '').trim();
+        const plan = JSON.parse(cleanJson);
+        applyAiPlan(plan);
+        btn.disabled = false;
+        btn.textContent = '✨ ఇక్కడే పరిష్కరించు & అమలు చేయి';
+        document.getElementById('aiCommandInput').value = '';
+        return;
+      } catch (err) {
+        // Fall back to built-in smart rule engine if API key invalid or network blocked
+      }
+    }
+
+    // Built-in Smart Local Assistant (Works offline / without API key too)
+    const plan = buildLocalAiPlan(cmd);
+    applyAiPlan(plan);
+    btn.disabled = false;
+    btn.textContent = '✨ ఇక్కడే పరిష్కరించు & అమలు చేయి';
+    document.getElementById('aiCommandInput').value = '';
+  }
+
+  function buildLocalAiPlan(cmd) {
+    const plan = {
+      replyTelugu: '',
+      addCourses: [],
+      addSubjects: [],
+      addClasses: [],
+      setQuizSeconds: null,
+      setTheme: null,
+      addWidget: null,
+      addLessons: []
+    };
+
+    const lower = cmd.toLowerCase();
+
+    // Theme color commands
+    if (lower.includes('ఆకుపచ్చ') || lower.includes('green')) {
+      plan.setTheme = { primary: '#065f46', light: '#059669' };
+      plan.replyTelugu += 'యాప్ థీమ్ ఆకుపచ్చ (Green) రంగులోకి మార్చబడింది. ';
+    } else if (lower.includes('ఎరుపు') || lower.includes('red') || lower.includes('maroon')) {
+      plan.setTheme = { primary: '#991b1b', light: '#dc2626' };
+      plan.replyTelugu += 'యాప్ థీమ్ ఎరుపు రంగులోకి మార్చబడింది. ';
+    } else if (lower.includes('నీలం') || lower.includes('blue')) {
+      plan.setTheme = { primary: '#1e3a8a', light: '#2563eb' };
+      plan.replyTelugu += 'యాప్ థీమ్ నీలం రంగులోకి మార్చబడింది. ';
+    }
+
+    // Timer seconds
+    const secMatch = cmd.match(/(\d+)\s*(సెకన్లు|సెకండ్లు|sec|seconds)/i);
+    if (secMatch) {
+      plan.setQuizSeconds = parseInt(secMatch[1], 10);
+      plan.replyTelugu += `క్విజ్ టైమర్ ${plan.setQuizSeconds} సెకన్లకు మార్చబడింది. `;
+    }
+
+    // Add subject
+    const subMatch = cmd.match(/(?:సబ్జెక్ట్|subject)\s*[:\-]?\s*([A-Za-z0-9\u0C00-\u0C7F\s&]+?)(?:\s+కలుపు|\s+చేర్చు|\s+add|$)/i);
+    if (subMatch && subMatch[1].trim().length > 1) {
+      const s = subMatch[1].trim();
+      plan.addSubjects.push(s);
+      plan.replyTelugu += `"${s}" సబ్జెక్ట్ యాప్‌లో చేర్చబడింది. `;
+    }
+
+    // Add course
+    const crsMatch = cmd.match(/(?:కోర్సు|course)\s*[:\-]?\s*([A-Za-z0-9\u0C00-\u0C7F\s&]+?)(?:\s+కలుపు|\s+చేర్చు|\s+add|$)/i);
+    if (crsMatch && crsMatch[1].trim().length > 1) {
+      const c = crsMatch[1].trim();
+      plan.addCourses.push(c);
+      plan.replyTelugu += `"${c}" కోర్సు చేర్చబడింది. `;
+    }
+
+    // Add custom card / notice widget
+    if (lower.includes('కార్డు') || lower.includes('గమనిక') || lower.includes('notice') || lower.includes('widget')) {
+      plan.addWidget = {
+        title: '📌 ప్రత్యేక గమనిక (Ravi_sir_dsc)',
+        body: cmd,
+        position: 'home'
+      };
+      plan.replyTelugu += 'హోమ్ స్క్రీన్‌లో కొత్త గమనిక కార్డు జత చేయబడింది. ';
+    }
+
+    // Multi-line syllabus/subtopics split
+    const lines = cmd.split('\n').map(x => x.trim()).filter(Boolean);
+    if (lines.length >= 2 && plan.replyTelugu === '') {
+      const targetSub = appData.subjects[0] || 'Telugu';
+      const targetCls = appData.classes[0] || '3rd Class';
+      lines.forEach((line, idx) => {
+        plan.addLessons.push({
+          subject: targetSub,
+          className: targetCls,
+          commonTopic: 'AI విభజించిన సబ్-టాపిక్స్',
+          title: line.replace(/^[\d\.\)\-\*]+\s*/, ''),
+          notes: line,
+          sourceRef: 'Admin AI Import',
+          questions: []
+        });
+      });
+      plan.replyTelugu = `${lines.length} అంశాలు సబ్-టాపిక్స్‌గా విభజించబడి Class-wise & Topic-wise విభాగాలలో జత చేయబడ్డాయి.`;
+    }
+
+    if (!plan.replyTelugu) {
+      plan.replyTelugu = 'మీ సూచన నమోదైంది. పూర్తి సహజ భాషా AI సవరణల కోసం పైన ఉన్న బాక్స్‌లో ఉచిత Gemini API Key సేవ్ చేసి మళ్ళీ ప్రయత్నించండి, లేదా "సబ్జెక్ట్ [పేరు] కలుపు" / "కోర్సు [పేరు] కలుపు" అని ఆదేశించండి.';
+    }
+    return plan;
+  }
+
+  function applyAiPlan(plan) {
+    if (Array.isArray(plan.addCourses)) {
+      plan.addCourses.forEach(c => {
+        if (c && !appData.courses.includes(c)) appData.courses.push(c);
+      });
+    }
+    if (Array.isArray(plan.addSubjects)) {
+      plan.addSubjects.forEach(s => {
+        if (s && !appData.subjects.includes(s)) appData.subjects.push(s);
+      });
+    }
+    if (Array.isArray(plan.addClasses)) {
+      plan.addClasses.forEach(cl => {
+        if (cl && !appData.classes.includes(cl)) appData.classes.push(cl);
+      });
+    }
+    if (plan.setQuizSeconds && Number(plan.setQuizSeconds) >= 5) {
+      appData.quizSeconds = Number(plan.setQuizSeconds);
+    }
+    if (plan.setTheme && plan.setTheme.primary) {
+      appData.themePrimary = plan.setTheme.primary;
+      appData.themeLight = plan.setTheme.light || plan.setTheme.primary;
+    }
+    if (plan.addWidget && plan.addWidget.title) {
+      appData.customWidgets = appData.customWidgets || [];
+      appData.customWidgets.push({
+        id: 'W_' + Date.now(),
+        title: plan.addWidget.title,
+        body: plan.addWidget.body || '',
+        position: plan.addWidget.position || 'home'
+      });
+    }
+    if (Array.isArray(plan.addLessons)) {
+      plan.addLessons.forEach((l, i) => {
+        if (!l.title) return;
+        appData.lessons.push({
+          id: 'L_' + Date.now() + '_' + i,
+          subject: l.subject || appData.subjects[0] || 'Telugu',
+          className: l.className || appData.classes[0] || '3rd Class',
+          commonTopic: l.commonTopic || '',
+          title: l.title,
+          courses: [...appData.courses],
+          pdfUrl: '',
+          bookUrl: '',
+          ytUrl: '',
+          sourceRef: l.sourceRef || '',
+          notes: l.notes || '',
+          questions: Array.isArray(l.questions) ? l.questions : []
+        });
+      });
+    }
+
+    persist();
+    renderAdminLists();
+    appendAiLog(`✅ <strong>Gemini AI:</strong> ${plan.replyTelugu || 'మార్పులు విజయవంతంగా అమలు చేయబడ్డాయి!'}`);
+    speakText(plan.replyTelugu || 'మార్పులు అమలు చేయబడ్డాయి.');
+  }
+
+  // ==================== STANDARD ADMIN FUNCTIONS ====================
+  function unlockAdmin() {
+    const entered = document.getElementById('adminPwdInput').value.trim();
+    if (!entered) { alert('పాస్‌వర్డ్ రాయండి.'); return; }
+    const saved = localStorage.getItem(PWD_KEY);
+    if (!saved) {
+      localStorage.setItem(PWD_KEY, entered);
+      alert('కొత్త అడ్మిన్ పాస్‌వర్డ్ సెట్ చేయబడింది!');
+    } else if (saved !== entered) {
+      alert('తప్పు పాస్‌వర్డ్!');
+      return;
+    }
+    document.getElementById('adminLockBox').classList.add('hidden');
+    document.getElementById('adminWorkspace').classList.remove('hidden');
+    document.getElementById('geminiApiKey').value = localStorage.getItem(AI_KEY_STORAGE) || '';
+    renderAdminLists();
+  }
+
+  function switchAdminTab(tab, btn) {
+    ['lesson', 'quiz', 'structure', 'notif', 'tracker', 'backup'].forEach(t => {
+      document.getElementById('adm-' + t).classList.add('hidden');
+    });
+    document.getElementById('adm-' + tab).classList.remove('hidden');
+    document.querySelectorAll('#adminWorkspace .tabs .tab-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    renderAdminLists();
+  }
+
+  function addStructureItem(field, inputId) {
+    const val = document.getElementById(inputId).value.trim();
+    if (!val) return;
+    if (!appData[field].includes(val)) {
+      appData[field].push(val);
+      persist();
+      renderAdminLists();
+    }
+    document.getElementById(inputId).value = '';
+  }
+
+  function removeStructureItem(field, idx) {
+    appData[field].splice(idx, 1);
+    persist();
+    renderAdminLists();
+  }
+
+  function saveQuizSeconds() {
+    const s = parseInt(document.getElementById('quizSecondsInput').value, 10);
+    if (s >= 5) {
+      appData.quizSeconds = s;
+      persist();
+      alert('క్విజ్ టైమర్ సేవ్ అయింది!');
+    }
+  }
+
+  function saveAdminLesson() {
+    const subject = document.getElementById('admSubject').value;
+    const className = document.getElementById('admClass').value;
+    const commonTopic = document.getElementById('admCommonTopic').value.trim();
+    const title = document.getElementById('admLessonTitle').value.trim();
+    const pdfUrl = document.getElementById('admPdfUrl').value.trim();
+    const bookUrl = document.getElementById('admBookUrl').value.trim();
+    const ytUrl = document.getElementById('admYtUrl').value.trim();
+    const sourceRef = document.getElementById('admSourceRef').value.trim();
+    const notes = document.getElementById('admNotes').value.trim();
+
+    if (!title) { alert('దయచేసి Lesson / Sub-topic Name రాయండి.'); return; }
+    const courses = Array.from(document.querySelectorAll('#admCourseChecks input:checked')).map(c => c.value);
+
+    appData.lessons.push({
+      id: 'L_' + Date.now(),
+      subject,
+      className,
+      commonTopic,
+      title,
+      courses,
+      pdfUrl,
+      bookUrl,
+      ytUrl,
+      sourceRef,
+      notes,
+      questions: []
+    });
+    persist();
+
+    ['admLessonTitle', 'admPdfUrl', 'admBookUrl', 'admYtUrl', 'admSourceRef', 'admNotes'].forEach(id => document.getElementById(id).value = '');
+    alert('పాఠం సేవ్ అయింది!');
+    renderAdminLists();
+  }
+
+  function updateLessonYoutube(id) {
+    const l = appData.lessons.find(x => x.id === id);
+    if (!l) return;
+    const newUrl = prompt('YouTube Video Link ఇవ్వండి:', l.ytUrl || '');
+    if (newUrl !== null) {
+      l.ytUrl = newUrl.trim();
+      persist();
+      renderAdminLists();
+    }
+  }
+
+  function deleteLesson(id) {
+    if (!confirm('ఈ పాఠాన్ని తొలగించాలా?')) return;
+    appData.lessons = appData.lessons.filter(x => x.id !== id);
+    persist();
+    renderAdminLists();
+  }
+
+  function saveAdminQuestion() {
+    const lessonId = document.getElementById('admQuizLessonSelect').value;
+    const l = appData.lessons.find(x => x.id === lessonId);
+    if (!l) { alert('ముందుగా పాఠం ఎంచుకోండి.'); return; }
+
+    const q = document.getElementById('qInput').value.trim();
+    const opts = [
+      document.getElementById('optA').value.trim(),
+      document.getElementById('optB').value.trim(),
+      document.getElementById('optC').value.trim(),
+      document.getElementById('optD').value.trim()
+    ];
+    const ans = parseInt(document.getElementById('qCorrect').value, 10);
+    const source = document.getElementById('qSource').value.trim();
+
+    if (!q || opts.some(o => !o)) { alert('ప్రశ్న మరియు నాలుగు ఆప్షన్లు రాయండి.'); return; }
+    l.questions.push({ q, opts, ans, source });
+    persist();
+    ['qInput', 'optA', 'optB', 'optC', 'optD', 'qSource'].forEach(id => document.getElementById(id).value = '');
+    renderAdminQuestions();
+  }
+
+  function deleteQuestion(lessonId, idx) {
+    const l = appData.lessons.find(x => x.id === lessonId);
+    if (!l) return;
+    l.questions.splice(idx, 1);
+    persist();
+    renderAdminQuestions();
+  }
+
+  function renderAdminQuestions() {
+    const lessonId = document.getElementById('admQuizLessonSelect').value;
+    const l = appData.lessons.find(x => x.id === lessonId);
+    const box = document.getElementById('adminQuestionsList');
+    if (!l || l.questions.length === 0) {
+      box.innerHTML = '<p style="color:var(--muted);">ఈ పాఠంలో ప్రశ్నలు లేవు.</p>';
+      return;
+    }
+    box.innerHTML = l.questions.map((item, i) => `
+      <div style="padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:8px;">
+        <strong>${i + 1}. ${item.q}</strong>
+        <div style="font-size:13px; color:var(--muted);">జవాబు: ${String.fromCharCode(65 + item.ans)}) ${item.opts[item.ans]} ${item.source ? `| ${item.source}` : ''}</div>
+        <button class="btn-danger" style="margin-top:6px;" onclick="deleteQuestion('${lessonId}', ${i})">తొలగించు</button>
+      </div>
+    `).join('');
+  }
+
+  function saveNotification() {
+    const title = document.getElementById('nTitle').value.trim();
+    const link = document.getElementById('nLink').value.trim();
+    if (!title || !link) { alert('నోటిఫికేషన్ పేరు మరియు Official Link లేదా PDF Link తప్పనిసరి.'); return; }
+    appData.notifications.push({
+      id: 'N_' + Date.now(),
+      title,
+      link,
+      totalPosts: document.getElementById('nTotalPosts').value.trim(),
+      eligiblePosts: document.getElementById('nEligiblePosts').value.trim(),
+      lastDate: document.getElementById('nLastDate').value.trim(),
+      hallTicket: document.getElementById('nHallTicket').value.trim(),
+      examDate: document.getElementById('nExamDate').value.trim()
+    });
+    persist();
+    ['nTitle', 'nLink', 'nTotalPosts', 'nEligiblePosts', 'nLastDate', 'nHallTicket', 'nExamDate'].forEach(id => document.getElementById(id).value = '');
+    renderAdminLists();
+  }
+
+  function deleteNotification(id) {
+    appData.notifications = appData.notifications.filter(n => n.id !== id);
+    persist();
+    renderAdminLists();
+  }
+
+  function saveWebhook() {
+    appData.webhookUrl = document.getElementById('webhookUrlInput').value.trim();
+    persist();
+    alert('Google Sheet Webhook URL సేవ్ అయింది!');
+  }
+
+  function renderAdminLists() {
+    syncDynamicDropdowns();
+
+    const lBox = document.getElementById('adminLessonsList');
+    if (lBox) {
+      lBox.innerHTML = appData.lessons.length === 0
+        ? '<p style="color:var(--muted);">ఇంకా పాఠాలు లేవు.</p>'
+        : appData.lessons.map(l => `
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:8px;">
+            <div>
+              <strong>${l.title}</strong> (${l.subject} - ${l.className})
+              <div style="font-size:12px; color:var(--muted);">YouTube: ${l.ytUrl ? '✅ జత చేయబడింది' : '⏳ ఇంకా ఇవ్వలేదు'} | ప్రశ్నలు: ${(l.questions || []).length}</div>
+            </div>
+            <div style="display:flex; gap:6px;">
+              <button class="btn-primary" onclick="updateLessonYoutube('${l.id}')">🎥 YouTube ఎడిట్</button>
+              <button class="btn-danger" onclick="deleteLesson('${l.id}')">తొలగించు</button>
+            </div>
+          </div>
+        `).join('');
+    }
+
+    const qSel = document.getElementById('admQuizLessonSelect');
+    if (qSel) {
+      qSel.innerHTML = appData.lessons.map(l => `<option value="${l.id}">${l.subject} - ${l.className}: ${l.title}</option>`).join('');
+      renderAdminQuestions();
+    }
+
+    // Structure chips
+    const cChips = document.getElementById('listCoursesChips');
+    if (cChips) cChips.innerHTML = appData.courses.map((c, i) => `<span class="pill">${c} <b style="cursor:pointer;" onclick="removeStructureItem('courses', ${i})">×</b></span>`).join('');
+    const sChips = document.getElementById('listSubjectsChips');
+    if (sChips) sChips.innerHTML = appData.subjects.map((s, i) => `<span class="pill green">${s} <b style="cursor:pointer;" onclick="removeStructureItem('subjects', ${i})">×</b></span>`).join('');
+    const clChips = document.getElementById('listClassesChips');
+    if (clChips) clChips.innerHTML = appData.classes.map((cl, i) => `<span class="pill pink">${cl} <b style="cursor:pointer;" onclick="removeStructureItem('classes', ${i})">×</b></span>`).join('');
+    const qSecIn = document.getElementById('quizSecondsInput');
+    if (qSecIn) qSecIn.value = appData.quizSeconds || 30;
+
+    const nBox = document.getElementById('adminNotifList');
+    if (nBox) {
+      nBox.innerHTML = appData.notifications.map(n => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:8px;">
+          <div><strong>${n.title}</strong> — <a href="${n.link}" target="_blank">Link</a></div>
+          <button class="btn-danger" onclick="deleteNotification('${n.id}')">తొలగించు</button>
+        </div>
+      `).join('');
+    }
+
+    const wInput = document.getElementById('webhookUrlInput');
+    if (wInput) wInput.value = appData.webhookUrl || '';
+    const pBox = document.getElementById('participantLogsBox');
+    if (pBox) {
+      pBox.innerHTML = appData.participants.length === 0
+        ? '<p style="color:var(--muted);">ఇంకా లాగిన్/క్విజ్ రికార్డులు లేవు.</p>'
+        : appData.participants.slice(0, 30).map(p => `
+          <div style="font-size:13px; padding:8px; border-bottom:1px solid #e2e8f0;">
+            <strong>${p.name}</strong> (${p.district}) — ${p.action}: ${p.detail} <span style="color:var(--muted);">[${p.time}]</span>
+          </div>
+        `).join('');
+    }
+  }
+
+  function exportBackup() {
+    const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'ravi_sir_dsc_backup.json';
+    a.click();
+  }
+
+  function importBackup() {
+    try {
+      const parsed = JSON.parse(document.getElementById('importJsonBox').value);
+      if (parsed && Array.isArray(parsed.lessons)) {
+        appData = Object.assign({}, DEFAULT_DATA, parsed);
+        persist();
+        alert('బ్యాకప్ విజయవంతంగా ఇంపోర్ట్ అయింది!');
+        renderAdminLists();
+      }
+    } catch (e) {
+      alert('సరైన JSON డేటా పేస్ట్ చేయండి.');
+    }
+  }
+
+  function clearAllData() {
+    if (!confirm('మొత్తం డేటాను తొలగించి ఖాళీ యాప్ చేయాలా?')) return;
+    appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+    persist();
+    renderAdminLists();
+  }
+
+  function shareText(txt) {
+    if (navigator.share) {
+      navigator.share({ title: 'Ravi_sir_dsc', text: txt }).catch(() => {});
+    } else {
+      window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank');
+    }
+  }
+
+  function shareApp() {
+    shareText('Ravi_sir_dsc - AP DSC, AP TET & CTET ఉచిత ప్రిపరేషన్ మరియు క్విజ్ యాప్: ' + window.location.href);
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    applyThemeAndWidgets();
+    syncDynamicDropdowns();
+    if (currentUser) {
+      showView('home');
+      speakText(`స్వాగతం ${currentUser.name} గారు! మీ ${currentUser.course} మరియు Methods విభాగాలు సిద్ధంగా ఉన్నాయి.`);
+    } else {
+      showView('login');
+      speakText("నమస్కారం! Ravi sir dsc యాప్‌కు స్వాగతం. ముందుగా మీ పేరు, ఫోన్ నంబర్, కోర్సు మరియు జిల్లా వివరాలు నమోదు చేయండి.");
+    }
+  });
+</script>
+</body>
+</html>
